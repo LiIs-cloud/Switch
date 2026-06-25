@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# PyInstaller
+build/
+*.spec
+
+# Local dependencies
+py-libs/
+
+# Project files
+downloads/
+*.bak
+_*.py
+_*.bat
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Keep ffmpeg binary (needed for audio/video)
+!ffmpeg.exe
+
+# Keep dist output
+!dist/
+dist/*.exe
